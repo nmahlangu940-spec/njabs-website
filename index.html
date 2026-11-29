@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A little corner of the internet belonging to Njabs.">
+  <title>Njabs' Space ✦</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Njabs' Space home">N<span>✦</span></a>
+      <span class="top-note">A LITTLE CORNER OF THE INTERNET</span>
+      <span class="online"><i></i> AVAILABLE FOR GOOD VIBES</span>
+    </header>
+
+    <main>
+      <section class="screen active" id="welcome-screen">
+        <div class="hero">
+          <p class="eyebrow">WELCOME TO MY SPACE</p>
+          <h1>Njabs'<br><span>Space.</span></h1>
+          <p class="intro">A calm little corner to explore, relax, and see what's going on. No pressure. Just good energy.</p>
+          <button class="primary-btn" id="enter-btn">Come on in <span>↗</span></button>
+          <p class="tiny-note">Take your time. You're among friends. Probably.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="sun"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="art-card">
+            <span class="art-star">✳</span>
+            <p>GOOD<br>ENERGY<br>ONLY.</p>
+            <span class="art-caption">EST. whenever I felt like it</span>
+          </div>
+          <span class="float-tag tag-one">✦ stay a while</span>
+          <span class="float-tag tag-two">☁ breathe</span>
+        </div>
+      </section>
+
+      <section class="screen" id="vibe-screen">
+        <div class="section-heading">
+          <p class="eyebrow">FIRST THINGS FIRST</p>
+          <h2>What's your<br><span>vibe today?</span></h2>
+          <p>Pick whichever feels closest. There are no wrong answers here.</p>
+        </div>
+        <div class="choice-grid" id="vibe-choices">
+          <button class="choice" data-choice="Chill mode"><span>☁</span><b>Chill mode</b><small>Just taking it easy</small></button>
+          <button class="choice" data-choice="Main character energy"><span>✦</span><b>Main character</b><small>Today is about me</small></button>
+          <button class="choice" data-choice="Curious mode"><span>⌕</span><b>Curious mode</b><small>Let's see what's here</small></button>
+        </div>
+        <button class="text-btn" id="vibe-next" disabled>Continue →</button>
+      </section>
+
+      <section class="screen" id="activity-screen">
+        <div class="section-heading">
+          <p class="eyebrow">MAKE YOURSELF AT HOME</p>
+          <h2>What brings<br><span>you here?</span></h2>
+          <p>Choose an option. I promise this is a normal website experience.</p>
+        </div>
+        <div class="activity-list" id="activity-choices">
+          <button class="activity" data-choice="I came to explore"><span>01</span><b>Just exploring</b><i>↗</i></button>
+          <button class="activity" data-choice="I came to relax"><span>02</span><b>Looking for a little break</b><i>↗</i></button>
+          <button class="activity" data-choice="I came to meet Njabs"><span>03</span><b>Here to meet Njabs</b><i>↗</i></button>
+        </div>
+        <button class="text-btn" id="activity-next" disabled>One last thing →</button>
+      </section>
+
+      <section class="screen" id="name-screen">
+        <div class="name-card">
+          <p class="eyebrow">BEFORE YOU GO IN</p>
+          <h2>What should<br>we call you?</h2>
+          <p>First name or nickname is perfect. Keep your personal details to yourself.</p>
+          <form id="name-form">
+            <label for="visitor-name">YOUR NAME</label>
+            <input id="visitor-name" name="visitor-name" maxlength="24" autocomplete="off" placeholder="e.g. Alex" required>
+            <button class="primary-btn" type="submit">That's me <span>↗</span></button>
+          </form>
+          <p class="tiny-note">This stays in this page. Nothing is sent anywhere.</p>
+        </div>
+      </section>
+
+      <section class="screen" id="loading-screen">
+        <div class="loading-card">
+          <div class="loader"></div>
+          <p class="eyebrow">PERSONALISING YOUR EXPERIENCE</p>
+          <h2>One tiny second...</h2>
+          <p id="loading-message">Making this space feel like yours.</p>
+          <div class="progress"><span></span></div>
+        </div>
+      </section>
+
+      <section class="screen reveal-screen" id="reveal-screen">
+        <div class="reveal-content">
+          <p class="eyebrow">PERSONALISATION COMPLETE</p>
+          <p class="reveal-small">Well, well, well...</p>
+          <h2 id="reveal-title">Oh. It's you.</h2>
+          <div class="nickname-box">
+            <span>YOUR OFFICIAL INTERNET NICKNAME</span>
+            <strong id="nickname">Captain Unsupervised</strong>
+          </div>
+          <p id="roast-copy" class="roast-copy"></p>
+          <div class="receipt">
+            <div><span>Vibe selected</span><b id="receipt-vibe"></b></div>
+            <div><span>Reason for visit</span><b id="receipt-reason"></b></div>
+            <div><span>Trust level</span><b>Under review. Obviously.</b></div>
+          </div>
+          <button class="primary-btn" id="more-btn">I would like to appeal <span>↗</span></button>
+          <p class="tiny-note">Appeals are reviewed by a committee of absolutely nobody.</p>
+        </div>
+      </section>
+
+      <section class="screen" id="appeal-screen">
+        <div class="appeal-card">
+          <p class="eyebrow">APPEALS DEPARTMENT</p>
+          <h2>Your appeal<br><span>has been received.</span></h2>
+          <div class="stamp">DENIED<br>WITH LOVE</div>
+          <p id="appeal-copy">We carefully considered your request and then immediately ignored it.</p>
+          <button class="primary-btn" id="restart-btn">Start this nonsense again ↻</button>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>© <span id="year"></span> NJABS' SPACE</span><span>MADE WITH QUESTIONABLE INTENTIONS ✦</span></footer>
+  </div>
+</body>
+</html>
